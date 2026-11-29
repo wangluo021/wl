@@ -9,7 +9,7 @@ authors:
   - Alan Taub
   - Mihaela Banu
 date: "2026-06-01T00:00:00Z"
-doi: ""
+doi: "10.3390/polym18060679"
 publishDate: "2026-06-01T00:00:00Z"
 publication_types: ["2"]
 publication: "Polymers 18(6), 679"

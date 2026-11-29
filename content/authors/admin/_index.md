@@ -22,7 +22,7 @@ organizations:
     url: https://me.engin.umich.edu
 
 # Short bio (displayed in user profile at end of posts)
-bio: My research focuses on scalable solid-state battery processing, low-cost carbon fiber composite pultrusion, recycled composite manufacturing, multiphysics simulation, and data-driven process optimization.
+bio: My research focuses on composite pultrusion and solid-state battery manufacturing through experimental characterization, multiphysics simulation, and data-driven modeling.
 
 # Interests to show in About widget
 interests:
@@ -71,5 +71,5 @@ email: ''
 highlight_name: true
 ---
 
-Luohaoran Wang is a Ph.D. candidate in Mechanical Engineering at the University of Michigan, Ann Arbor, working with Prof. Miki Banu. His research spans scalable solid-state battery processing, low-cost carbon fiber composite pultrusion for electric-vehicle structures, recycled carbon fiber composite manufacturing, and thermomechanical characterization of aerospace thermoplastic prepregs. He combines experiments, COMSOL/ABAQUS/LS-DYNA simulation, digital image correlation, and machine learning to connect processing conditions, material architecture, and structural performance.
+Luohaoran Wang is a Ph.D. candidate in Mechanical Engineering at the University of Michigan, Ann Arbor, working with Prof. Miki Banu. His research focuses on composite pultrusion and solid-state battery manufacturing. For pultruded composites, he studies cure kinetics, fiber architecture, and thermochemical-mechanical behavior to connect manufacturing conditions with structural performance. For solid-state batteries, he develops scalable spray deposition and dry processing workflows. His work combines experimental characterization, multiphysics simulation, and data-driven modeling, building on experience in recycled carbon fiber composites and aerospace thermoplastic prepregs.
 {style="text-align: justify;"}
