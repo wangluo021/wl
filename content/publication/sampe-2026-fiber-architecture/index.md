@@ -7,7 +7,7 @@ authors:
   - Elias Shakour
   - Mihaela Banu
 date: "2026-04-27T00:00:00Z"
-doi: ""
+doi: "10.33599/nasampe/s.26.32"
 publishDate: "2026-04-27T00:00:00Z"
 publication_types: ["1"]
 publication: "SAMPE 2026"
